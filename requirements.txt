@@ -1,0 +1,9 @@
+streamlit>=1.50
+duckdb                  # use uma versão suportada pelo MotherDuck
+tzdata                  # fuso America/Sao_Paulo no Windows
+./sharepoint_tools
+python-dotenv
+# Pacote sharepoint_tools (já traz msal e office365-rest-python-client).
+# PREENCHER com a forma de instalação que vocês usam, ex.:
+# sharepoint-tools @ git+https://github.com/<usuario>/<repositorio>.git
+# ou, localmente: pip install -e caminho/para/sharepoint_tools
